@@ -102,7 +102,7 @@ const FEATURED_PROJECTS = [
     year: "2024", 
     tools: "Figma, Illustrator",
     hideMockupLabels: true,
-    image: "img/Golobe---Travel-agency-website-Golobe---Thumbnail---1.png",
+    image: "img/Golobe---Travel-agency-website-Golobe---Thumbnail---1.jpg",
     link: "case-study.html?id=golbe-travel",
     
     overview: "Golobe was conceived as a premium digital storefront for a modern travel agency. The travel industry is highly competitive, and users are often overwhelmed by the sheer number of options when booking flights and hotels. The goal of this project was to create a clean, inspiring, and highly intuitive web experience that cuts through the noise. I focused on designing a strong visual hierarchy that prioritizes high-quality destination imagery, while ensuring the booking flows for flights and hotels are as frictionless as possible. The final design establishes Golobe as a trustworthy, aspirational brand for both leisure and business travelers, reducing the anxiety often associated with planning complex trips.",
@@ -555,7 +555,7 @@ const OTHER_PROJECTS = [
     { 
     id: "eattak", 
     title: "Eattak (Food App UI)", 
-    image: "img/Eattak--Food-App-UI--Smartphones_Mockup_Diagonal_Composition-1.png", 
+    image: "img/Eattak--Food-App-UI--Smartphones_Mockup_Diagonal_Composition-1.jpg", 
     category: "UI/UX",
     description: "A modern, vibrant food delivery application designed to make discovering new restaurants, browsing menus, and tracking orders an absolute delight for hungry users.",
     tags: ["Mobile App", "Food Delivery", "UI Design"],
@@ -1486,7 +1486,7 @@ const OTHER_PROJECTS = [
     {
     id: "swipeworthy-carousel-templates",
     title: "SwipeWorthy — Social Carousel Templates",
-    image: "img/Social-Media-Carousel-Post-Templates-Instagram-post---1.png",
+    image: "img/Social-Media-Carousel-Post-Templates-Instagram-post---1.jpg",
     category: "Graphic",
     description: "A highly engaging collection of social media carousel templates designed to maximize scroll-stopping power and audience retention on platforms like Instagram and LinkedIn.",
     tags: ["Social Media", "Graphic Design", "Templates"],
@@ -1510,9 +1510,9 @@ const OTHER_PROJECTS = [
       { num: "2x", desc: "Increase in average swipe-through rate compared to single-image posts.", color: "var(--accent-purple)" }
     ],
     mockups: [
-      "img/Social-Media-Carousel-Post-Templates-Instagram-post---1.png",
+      "img/Social-Media-Carousel-Post-Templates-Instagram-post---1.jpg",
       "img/Social-Media-Carousel-Post-Templates-Instagram-post---2.png",
-      "img/Social-Media-Carousel-Post-Templates-Instagram-post---3.png",
+      "img/Social-Media-Carousel-Post-Templates-Instagram-post---3.jpg",
       "img/Social-Media-Carousel-Post-Templates-Instagram-post---4.png"
     ],
     sections: [
@@ -1656,7 +1656,7 @@ const OTHER_PROJECTS = [
     
     websiteMockups: [
       "img/Tour-Company-Website-Design-Home-Screen.png",
-      "img/Tour-Company-Website-Design-Tours-Screen.png",
+      "img/Tour-Company-Website-Design-Tours-Screen.jpg",
       "img/Tour-Company-Website-Design-Contact-Screen.png",
       "img/Tour-Company-Website-Design-Overlay.png"
     ]
@@ -1664,7 +1664,7 @@ const OTHER_PROJECTS = [
     {
     id: "explorer-tourism-website",
     title: "Explorer — Tourism Website",
-    image: "img/Tourism-Website---3-Desktop---1.png",
+    image: "img/Tourism-Website---3-Desktop---1.jpg",
     category: "Web",
     description: "A modern, content-rich tourism website designed to showcase global destinations, curated travel packages, and inspire users to book their next adventure.",
     tags: ["Web Design", "Tourism", "UI/UX"],
@@ -1688,11 +1688,11 @@ const OTHER_PROJECTS = [
     ],
     
     websiteMockups: [
-      "img/Tourism-Website---3-Desktop---1.png",
-      "img/Tourism-Website---3-Desktop---2.png",
-      "img/Tourism-Website---3-Desktop---3.png",
-      "img/Tourism-Website---3-Desktop---4.png",
-      "img/Tourism-Website---3-Desktop---5.png"
+      "img/Tourism-Website---3-Desktop---1.jpg",
+      "img/Tourism-Website---3-Desktop---2.jpg",
+      "img/Tourism-Website---3-Desktop---3.jpg",
+      "img/Tourism-Website---3-Desktop---4.jpg",
+      "img/Tourism-Website---3-Desktop---5.jpg"
     ]
   },
     {
@@ -1763,7 +1763,7 @@ const OTHER_PROJECTS = [
     {
     id: "zomato-redesign",
     title: "Zomato ReDesign — Food Delivery Experience",
-    image: "img/Zomato-ReDesign-Frame-1----1.png",
+    image: "img/Zomato-ReDesign-Frame-1----1.jpg",
     category: "UI/UX",
     description: "A conceptual redesign of the Zomato mobile app, aimed at decluttering the home feed, improving the search and discovery experience, and streamlining the user profile.",
     tags: ["Mobile App", "Food Delivery", "Redesign"],
@@ -1806,7 +1806,7 @@ const OTHER_PROJECTS = [
           "img/Zomato-ReDesign-Android-Large---1.png",
           "img/Zomato-ReDesign-Android-Small---2.png",
           "img/Zomato-ReDesign-Frame-1.png",
-          "img/Zomato-ReDesign-Group-40.png",
+          "img/Zomato-ReDesign-Group-40.jpg",
           "img/Zomato-ReDesign-IMG_3651.png",
           "img/Zomato-ReDesign-IMG_3652.png",
           "img/Zomato-ReDesign-IMG_3653.png",
