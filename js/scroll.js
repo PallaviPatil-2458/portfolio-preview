@@ -1,1 +1,25 @@
-Ly8gLS0tLS0tLS0tLSAxLiBTa2lsbCBiYXJzIGFuaW1hdGUgLS0tLS0tLS0tLQpjb25zdCBza2lsbE9ic2VydmVyID0gbmV3IEludGVyc2VjdGlvbk9ic2VydmVyKChlbnRyaWVzKSA9PiB7CiAgZW50cmllcy5mb3JFYWNoKGVudHJ5ID0+IHsKICAgIGlmIChlbnRyeS5pc0ludGVyc2VjdGluZykgewogICAgICBjb25zdCBwY3QgPSBlbnRyeS50YXJnZXQuZGF0YXNldC5wY3Q7CiAgICAgIGNvbnN0IGJhciA9IGVudHJ5LnRhcmdldC5xdWVyeVNlbGVjdG9yKCcuc2tpbGxfX2JhcicpOwogICAgICBpZiAoYmFyKSBiYXIuc3R5bGUud2lkdGggPSBwY3QgKyAnJSc7CiAgICAgIHNraWxsT2JzZXJ2ZXIudW5vYnNlcnZlKGVudHJ5LnRhcmdldCk7CiAgICB9CiAgfSk7Cn0sIHsgdGhyZXNob2xkOiAwLjUgfSk7CgpmdW5jdGlvbiB0cmlnZ2VyU2tpbGxCYXJzKCkgewogIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5za2lsbCcpLmZvckVhY2goZWwgPT4gewogICAgY29uc3QgYmFyID0gZWwucXVlcnlTZWxlY3RvcignLnNraWxsX19iYXInKTsKICAgIC8vIE9ubHkgcmUtYW5pbWF0ZSBpZiB0aGUgYmFyIGlzIGN1cnJlbnRseSBlbXB0eQogICAgaWYgKGJhciAmJiBiYXIuc3R5bGUud2lkdGggPT09ICcnKSB7CiAgICAgIHNraWxsT2JzZXJ2ZXIub2JzZXJ2ZShlbCk7CiAgICB9CiAgfSk7Cn0KdHJpZ2dlclNraWxsQmFycygpOyAvLyBJbml0aWFsIGxvYWQKCi8vIExpc3RlbiBmb3IgdGFiIGNoYW5nZXMgdG8gcmUtdHJpZ2dlciBhbmltYXRpb25zCndpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdzY3JvbGwnLCB0cmlnZ2VyU2tpbGxCYXJzKTsgLy8gRmFsbGJhY2s=
+// ---------- 1. Skill bars animate ----------
+const skillObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const pct = entry.target.dataset.pct;
+      const bar = entry.target.querySelector('.skill__bar');
+      if (bar) bar.style.width = pct + '%';
+      skillObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+function triggerSkillBars() {
+  document.querySelectorAll('.skill').forEach(el => {
+    const bar = el.querySelector('.skill__bar');
+    // Only re-animate if the bar is currently empty
+    if (bar && bar.style.width === '') {
+      skillObserver.observe(el);
+    }
+  });
+}
+triggerSkillBars(); // Initial load
+
+// Listen for tab changes to re-trigger animations
+window.addEventListener('scroll', triggerSkillBars); // Fallback

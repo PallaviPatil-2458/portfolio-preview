@@ -1,1 +1,97 @@
-Ly8gLS0tLS0tLS0tLSAxLiBGRUFUVVJFRCBQUk9KRUNUUyAoVG9wIDUpIC0tLS0tLS0tLS0KY29uc3QgZmVhdHVyZWRHcmlkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2ZlYXR1cmVkLWdyaWQnKTsKaWYgKGZlYXR1cmVkR3JpZCkgewogIGZlYXR1cmVkR3JpZC5pbm5lckhUTUwgPSBGRUFUVVJFRF9QUk9KRUNUUy5tYXAocCA9PiBgCiAgICA8YXJ0aWNsZSBjbGFzcz0icHJvamVjdC1jYXJkIj4KICAgICAgPGRpdiBjbGFzcz0icHJvamVjdC1jYXJkX19pbWFnZSI+CiAgICAgICAgPGltZyBzcmM9IiR7cC5pbWFnZX0iIGFsdD0iJHtwLnRpdGxlfSIgbG9hZGluZz0ibGF6eSIgb25lcnJvcj0idGhpcy5zdHlsZS5iYWNrZ3JvdW5kPScjZjJlYWY1Jzt0aGlzLnNyYz0nZGF0YTppbWFnZS9zdmcreG1sLCUzQ3N2ZyB4bWxucz0lMjJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyUyMiB3aWR0aD0lMjIxMDAlMjUlMjIgaGVpZ2h0PSUyMjEwMCUyNSUyMiUzRSUzQ3JlY3Qgd2lkdGg9JTIyMTAwJTI1JTIyIGhlaWdodD0lMjIxMDAlMjUlMjIgZmlsbD0lMjIlMjNmMmVhZjUlMjIvJTNFJTNDdGV4dCB4PSUyMjUwJTI1JTIyIHk9JTIyNTAlMjUlMjIgZm9udC1mYW1pbHk9JTIyc2Fucy1zZXJpZiUyMiBmb250LXNpemU9JTIyMTYlMjIgZmlsbD0lMjIlMjM5ZTg0YzglMjIgdGV4dC1hbmNob3I9JTIybWlkZGxlJTIyIGRvbWluYW50LWJhc2VsaW5lPSUyMm1pZGRsZSUyMiUzRUltYWdlIENvbWluZyBTb29uJTNDL3RleHQlM0UlM0Mvc3ZnJTNFJyI+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJwcm9qZWN0LWNhcmRfX2JvZHkiPgogICAgICAgIDxzcGFuIGNsYXNzPSJwcm9qZWN0LWNhcmRfX2NhdGVnb3J5Ij4ke3AuY2F0ZWdvcnl9PC9zcGFuPgogICAgICAgIDxoMyBjbGFzcz0icHJvamVjdC1jYXJkX190aXRsZSI+JHtwLnRpdGxlfTwvaDM+CiAgICAgICAgPHAgY2xhc3M9InByb2plY3QtY2FyZF9fZGVzYyI+JHtwLmRlc2NyaXB0aW9ufTwvcD4KICAgICAgICA8dWwgY2xhc3M9InRhZ3MiPiR7cC50YWdzLm1hcCh0ID0+IGA8bGk+JHt0fTwvbGk+YCkuam9pbignJyl9PC91bD4KICAgICAgICA8YSBocmVmPSIke3AubGlua30iIGNsYXNzPSJwcm9qZWN0LWNhcmRfX2xpbmsiPlZpZXcgQ2FzZSBTdHVkeSDihpI8L2E+CiAgICAgIDwvZGl2PgogICAgPC9hcnRpY2xlPgogIGApLmpvaW4oJycpOwp9CgovLyAtLS0tLS0tLS0tIDIuIEVYUEVSSUVOQ0UgLS0tLS0tLS0tLQpjb25zdCBleHBHcmlkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2V4cC1ncmlkJyk7CmlmIChleHBHcmlkKSB7CiAgZXhwR3JpZC5pbm5lckhUTUwgPSBFWFBFUklFTkNFLm1hcChqb2IgPT4gYAogICAgPGRpdiBjbGFzcz0iZXhwLWNhcmQiPgogICAgICA8ZGl2IGNsYXNzPSJleHAtY2FyZF9faGVhZCI+CiAgICAgICAgPGRpdj4KICAgICAgICAgIDxoMyBjbGFzcz0iZXhwLWNhcmRfX3RpdGxlIj4ke2pvYi50aXRsZX08L2gzPgogICAgICAgICAgPHNwYW4gY2xhc3M9ImV4cC1jYXJkX19jb21wYW55Ij4ke2pvYi5jb21wYW55fTwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8c3BhbiBjbGFzcz0iZXhwLWNhcmRfX2RhdGUiPiR7am9iLmRhdGV9PC9zcGFuPgogICAgICA8L2Rpdj4KICAgICAgPHVsIGNsYXNzPSJleHAtY2FyZF9fYnVsbGV0cyI+JHtqb2IuYnVsbGV0cy5tYXAoYiA9PiBgPGxpPiR7Yn08L2xpPmApLmpvaW4oJycpfTwvdWw+CiAgICA8L2Rpdj4KICBgKS5qb2luKCcnKTsKfQoKLy8gLS0tLS0tLS0tLSAzLiBTS0lMTFMgJiBUQUJTIC0tLS0tLS0tLS0KY29uc3Qgc2tpbGxUZW1wbGF0ZSA9IChzKSA9PiBgCiAgPGRpdiBjbGFzcz0ic2tpbGwiIGRhdGEtcGN0PSIke3MucGN0fSI+CiAgICA8ZGl2IGNsYXNzPSJza2lsbF9faGVhZCI+PHNwYW4+JHtzLm5hbWV9PC9zcGFuPjxzcGFuPiR7cy5wY3R9JTwvc3Bhbj48L2Rpdj4KICAgIDxkaXYgY2xhc3M9InNraWxsX190cmFjayI+PGRpdiBjbGFzcz0ic2tpbGxfX2JhciI+PC9kaXY+PC9kaXY+CiAgPC9kaXY+CmA7CmNvbnN0IHNraWxsc0Rlc2lnbkVsID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3NraWxscy1ncmlkLWRlc2lnbicpOwppZiAoc2tpbGxzRGVzaWduRWwpIHsKICBza2lsbHNEZXNpZ25FbC5pbm5lckhUTUwgPSBTS0lMTFNfREVTSUdOLm1hcChza2lsbFRlbXBsYXRlKS5qb2luKCcnKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnc2tpbGxzLWdyaWQtcmVzZWFyY2gnKS5pbm5lckhUTUwgPSBTS0lMTFNfUkVTRUFSQ0gubWFwKHNraWxsVGVtcGxhdGUpLmpvaW4oJycpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0b29sLWdyb3VwcycpLmlubmVySFRNTCA9IFRPT0xfR1JPVVBTLm1hcChnID0+IGAKICAgIDxkaXYgY2xhc3M9InRvb2wtZ3JvdXAiIHN0eWxlPSJtYXJnaW4tYm90dG9tOiAycmVtOyI+CiAgICAgIDxoNCBzdHlsZT0iZm9udC1zaXplOjAuODVyZW07IHRleHQtdHJhbnNmb3JtOnVwcGVyY2FzZTsgbGV0dGVyLXNwYWNpbmc6MC4xZW07IGNvbG9yOnZhcigtLXRleHQtc29mdCk7IG1hcmdpbi1ib3R0b206MC43NXJlbTsgZm9udC13ZWlnaHQ6NzAwOyI+JHtnLmxhYmVsfTwvaDQ+CiAgICAgIDx1bCBzdHlsZT0iZGlzcGxheTpmbGV4OyBmbGV4LXdyYXA6d3JhcDsgZ2FwOjAuNXJlbTsiPgogICAgICAgICR7Zy5pdGVtcy5tYXAoaSA9PiBgPGxpIHN0eWxlPSJmb250LXNpemU6MC45cmVtOyBmb250LXdlaWdodDo2MDA7IHBhZGRpbmc6MC41cmVtIDFyZW07IGJhY2tncm91bmQ6I2YyZWFmNTsgYm9yZGVyLXJhZGl1czo4cHg7IGNvbG9yOnZhcigtLXRleHQtbWFpbik7Ij4ke2l9PC9saT5gKS5qb2luKCcnKX0KICAgICAgPC91bD4KICAgIDwvZGl2PgogIGApLmpvaW4oJycpOwp9Cgpjb25zdCB0YWJzID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnLnNraWxscy10YWInKTsKY29uc3QgY29udGVudHMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcuc2tpbGxzLWNvbnRlbnQnKTsKdGFicy5mb3JFYWNoKHRhYiA9PiB7CiAgdGFiLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgKCkgPT4gewogICAgdGFicy5mb3JFYWNoKHQgPT4gdC5jbGFzc0xpc3QucmVtb3ZlKCdhY3RpdmUnKSk7CiAgICBjb250ZW50cy5mb3JFYWNoKGMgPT4gYy5zdHlsZS5kaXNwbGF5ID0gJ25vbmUnKTsKICAgIHRhYi5jbGFzc0xpc3QuYWRkKCdhY3RpdmUnKTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKHRhYi5kYXRhc2V0LnRhcmdldCkuc3R5bGUuZGlzcGxheSA9ICdibG9jayc7CiAgICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcuc2tpbGwnKS5mb3JFYWNoKGVsID0+IHsKICAgICAgY29uc3QgYmFyID0gZWwucXVlcnlTZWxlY3RvcignLnNraWxsX19iYXInKTsKICAgICAgaWYgKGJhciAmJiBiYXIuc3R5bGUud2lkdGggPT09ICcnKSBiYXIuc3R5bGUud2lkdGggPSBlbC5kYXRhc2V0LnBjdCArICclJzsKICAgIH0pOwogIH0pOwp9KTsKCi8vIC0tLS0tLS0tLS0gNC4gQ0VSVFMgJiBTVEFUUyAtLS0tLS0tLS0tCmNvbnN0IGNlcnRzR3JpZCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjZXJ0cy1ncmlkJyk7CmlmIChjZXJ0c0dyaWQpIHsKICBjZXJ0c0dyaWQuaW5uZXJIVE1MID0gQ0VSVFMubWFwKGMgPT4gYAogICAgPGRpdiBjbGFzcz0iY2VydC1jYXJkIj4KICAgICAgPGRpdiBjbGFzcz0iY2VydC1jYXJkX19pc3N1ZXIiPiR7Yy5pc3N1ZXJ9PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNlcnQtY2FyZF9fdGl0bGUiPiR7Yy50aXRsZX08L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iY2VydC1jYXJkX19tZXRhIj4ke2MubWV0YX08L2Rpdj4KICAgIDwvZGl2PgogIGApLmpvaW4oJycpOwp9Cgpjb25zdCBzdGF0c0dyaWQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnc3RhdHMtZ3JpZCcpOwppZiAoc3RhdHNHcmlkKSB7CiAgc3RhdHNHcmlkLmlubmVySFRNTCA9IFNUQVRTLm1hcChzID0+IGAKICAgIDxkaXYgY2xhc3M9InN0YXQtbGFyZ2UiPgogICAgICA8c3BhbiBjbGFzcz0ic3RhdC1sYXJnZV9fbnVtIj4ke3MubnVtfTwvc3Bhbj4KICAgICAgPHNwYW4gY2xhc3M9InN0YXQtbGFyZ2VfX2xhYmVsIj4ke3MubGFiZWx9PC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0ic3RhdC1sYXJnZV9fZGVzYyI+JHtzLmRlc2N9PC9zcGFuPgogICAgPC9kaXY+CiAgYCkuam9pbignJyk7Cn0KCmNvbnN0IHllYXJFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd5ZWFyJyk7CmlmICh5ZWFyRWwpIHllYXJFbC50ZXh0Q29udGVudCA9IG5ldyBEYXRlKCkuZ2V0RnVsbFllYXIoKTs=
+// ---------- 1. FEATURED PROJECTS (Top 5) ----------
+const featuredGrid = document.getElementById('featured-grid');
+if (featuredGrid) {
+  featuredGrid.innerHTML = FEATURED_PROJECTS.map(p => `
+    <article class="project-card">
+      <div class="project-card__image">
+        <img src="${p.image}" alt="${p.title}" loading="lazy" onerror="this.style.background='#f2eaf5';this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%25%22 height=%22100%25%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23f2eaf5%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%239e84c8%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EImage Coming Soon%3C/text%3E%3C/svg%3E'">
+      </div>
+      <div class="project-card__body">
+        <span class="project-card__category">${p.category}</span>
+        <h3 class="project-card__title">${p.title}</h3>
+        <p class="project-card__desc">${p.description}</p>
+        <ul class="tags">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>
+        <a href="${p.link}" class="project-card__link">View Case Study →</a>
+      </div>
+    </article>
+  `).join('');
+}
+
+// ---------- 2. EXPERIENCE ----------
+const expGrid = document.getElementById('exp-grid');
+if (expGrid) {
+  expGrid.innerHTML = EXPERIENCE.map(job => `
+    <div class="exp-card">
+      <div class="exp-card__head">
+        <div>
+          <h3 class="exp-card__title">${job.title}</h3>
+          <span class="exp-card__company">${job.company}</span>
+        </div>
+        <span class="exp-card__date">${job.date}</span>
+      </div>
+      <ul class="exp-card__bullets">${job.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+    </div>
+  `).join('');
+}
+
+// ---------- 3. SKILLS & TABS ----------
+const skillTemplate = (s) => `
+  <div class="skill" data-pct="${s.pct}">
+    <div class="skill__head"><span>${s.name}</span><span>${s.pct}%</span></div>
+    <div class="skill__track"><div class="skill__bar"></div></div>
+  </div>
+`;
+const skillsDesignEl = document.getElementById('skills-grid-design');
+if (skillsDesignEl) {
+  skillsDesignEl.innerHTML = SKILLS_DESIGN.map(skillTemplate).join('');
+  document.getElementById('skills-grid-research').innerHTML = SKILLS_RESEARCH.map(skillTemplate).join('');
+  document.getElementById('tool-groups').innerHTML = TOOL_GROUPS.map(g => `
+    <div class="tool-group" style="margin-bottom: 2rem;">
+      <h4 style="font-size:0.85rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-soft); margin-bottom:0.75rem; font-weight:700;">${g.label}</h4>
+      <ul style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+        ${g.items.map(i => `<li style="font-size:0.9rem; font-weight:600; padding:0.5rem 1rem; background:#f2eaf5; border-radius:8px; color:var(--text-main);">${i}</li>`).join('')}
+      </ul>
+    </div>
+  `).join('');
+}
+
+const tabs = document.querySelectorAll('.skills-tab');
+const contents = document.querySelectorAll('.skills-content');
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    contents.forEach(c => c.style.display = 'none');
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.target).style.display = 'block';
+    document.querySelectorAll('.skill').forEach(el => {
+      const bar = el.querySelector('.skill__bar');
+      if (bar && bar.style.width === '') bar.style.width = el.dataset.pct + '%';
+    });
+  });
+});
+
+// ---------- 4. CERTS & STATS ----------
+const certsGrid = document.getElementById('certs-grid');
+if (certsGrid) {
+  certsGrid.innerHTML = CERTS.map(c => `
+    <div class="cert-card">
+      <div class="cert-card__issuer">${c.issuer}</div>
+      <div class="cert-card__title">${c.title}</div>
+      <div class="cert-card__meta">${c.meta}</div>
+    </div>
+  `).join('');
+}
+
+const statsGrid = document.getElementById('stats-grid');
+if (statsGrid) {
+  statsGrid.innerHTML = STATS.map(s => `
+    <div class="stat-large">
+      <span class="stat-large__num">${s.num}</span>
+      <span class="stat-large__label">${s.label}</span>
+      <span class="stat-large__desc">${s.desc}</span>
+    </div>
+  `).join('');
+}
+
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();

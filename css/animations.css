@@ -1,1 +1,24 @@
-LyogUmV2ZWFsIG9uIHNjcm9sbCAqLw0KLnJldmVhbCB7DQogIG9wYWNpdHk6IDA7DQogIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgyNHB4KTsNCiAgdHJhbnNpdGlvbjogb3BhY2l0eSAwLjdzIGVhc2UsIHRyYW5zZm9ybSAwLjdzIGVhc2U7DQp9DQoucmV2ZWFsLnZpc2libGUgew0KICBvcGFjaXR5OiAxOw0KICB0cmFuc2Zvcm06IG5vbmU7DQp9DQoNCi8qIFN0YWdnZXIgY2hpbGRyZW4gKi8NCi5yZXZlYWwtc3RhZ2dlciA+ICogew0KICBvcGFjaXR5OiAwOw0KICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMTZweCk7DQogIHRyYW5zaXRpb246IG9wYWNpdHkgMC42cyBlYXNlLCB0cmFuc2Zvcm0gMC42cyBlYXNlOw0KfQ0KLnJldmVhbC1zdGFnZ2VyLnZpc2libGUgPiAqIHsgb3BhY2l0eTogMTsgdHJhbnNmb3JtOiBub25lOyB9DQoucmV2ZWFsLXN0YWdnZXIudmlzaWJsZSA+ICo6bnRoLWNoaWxkKDEpIHsgdHJhbnNpdGlvbi1kZWxheTogMC4wNXM7IH0NCi5yZXZlYWwtc3RhZ2dlci52aXNpYmxlID4gKjpudGgtY2hpbGQoMikgeyB0cmFuc2l0aW9uLWRlbGF5OiAwLjEwczsgfQ0KLnJldmVhbC1zdGFnZ2VyLnZpc2libGUgPiAqOm50aC1jaGlsZCgzKSB7IHRyYW5zaXRpb24tZGVsYXk6IDAuMTVzOyB9DQoucmV2ZWFsLXN0YWdnZXIudmlzaWJsZSA+ICo6bnRoLWNoaWxkKDQpIHsgdHJhbnNpdGlvbi1kZWxheTogMC4yMHM7IH0NCi5yZXZlYWwtc3RhZ2dlci52aXNpYmxlID4gKjpudGgtY2hpbGQoNSkgeyB0cmFuc2l0aW9uLWRlbGF5OiAwLjI1czsgfQ0KLnJldmVhbC1zdGFnZ2VyLnZpc2libGUgPiAqOm50aC1jaGlsZCg2KSB7IHRyYW5zaXRpb24tZGVsYXk6IDAuMzBzOyB9
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Stagger children */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal-stagger.visible > * { opacity: 1; transform: none; }
+.reveal-stagger.visible > *:nth-child(1) { transition-delay: 0.05s; }
+.reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.10s; }
+.reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.15s; }
+.reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.20s; }
+.reveal-stagger.visible > *:nth-child(5) { transition-delay: 0.25s; }
+.reveal-stagger.visible > *:nth-child(6) { transition-delay: 0.30s; }

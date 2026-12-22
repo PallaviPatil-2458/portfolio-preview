@@ -1,1 +1,39 @@
-Y29uc3QgYWxsUHJvamVjdHNHcmlkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2FsbC1wcm9qZWN0cy1ncmlkJyk7CmNvbnN0IGZpbHRlckJ0bnMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcuZmlsdGVyLWJ0bicpOwoKLy8gQ29tYmluZSBGRUFUVVJFRF9QUk9KRUNUUyBhbmQgT1RIRVJfUFJPSkVDVFMgaW50byBvbmUgbGlzdApjb25zdCBBTExfUFJPSkVDVFNfQ09NQklORUQgPSBbLi4uRkVBVFVSRURfUFJPSkVDVFMsIC4uLk9USEVSX1BST0pFQ1RTXTsKCmZ1bmN0aW9uIHJlbmRlckFsbFByb2plY3RzKGZpbHRlciA9ICdhbGwnKSB7CiAgLy8gRmlsdGVyIHRoZSBjb21iaW5lZCBhcnJheSBiYXNlZCBvbiB0aGUgc2VsZWN0ZWQgY2F0ZWdvcnkKICBjb25zdCBmaWx0ZXJlZCA9IGZpbHRlciA9PT0gJ2FsbCcgCiAgICA/IEFMTF9QUk9KRUNUU19DT01CSU5FRCAKICAgIDogQUxMX1BST0pFQ1RTX0NPTUJJTkVELmZpbHRlcihwID0+IHAuY2F0ZWdvcnkgPT09IGZpbHRlcik7CgogIGFsbFByb2plY3RzR3JpZC5pbm5lckhUTUwgPSBmaWx0ZXJlZC5tYXAocCA9PiBgCiAgICA8YSBocmVmPSJjYXNlLXN0dWR5Lmh0bWw/aWQ9JHtwLmlkfSIgY2xhc3M9ImdhbGxlcnktY2FyZCI+CiAgICAgIDxkaXYgY2xhc3M9ImdhbGxlcnktY2FyZF9faW1hZ2UiPgogICAgICAgIDxpbWcgc3JjPSIke3AuaW1hZ2V9IiBhbHQ9IiR7cC50aXRsZX0iIGxvYWRpbmc9ImxhenkiIG9uZXJyb3I9InRoaXMuc3R5bGUuYmFja2dyb3VuZD0nI2YyZWFmNSc7dGhpcy5zcmM9J2RhdGE6aW1hZ2Uvc3ZnK3htbCwlM0NzdmcgeG1sbnM9JTIyaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmclMjIgd2lkdGg9JTIyMTAwJTI1JTIyIGhlaWdodD0lMjIxMDAlMjUlMjIlM0UlM0NyZWN0IHdpZHRoPSUyMjEwMCUyNSUyMiBoZWlnaHQ9JTIyMTAwJTI1JTIyIGZpbGw9JTIyJTIzZjJlYWY1JTIyLyUzRSUzQ3RleHQgeD0lMjI1MCUyNSUyMiB5PSUyMjUwJTI1JTIyIGZvbnQtZmFtaWx5PSUyMnNhbnMtc2VyaWYlMjIgZm9udC1zaXplPSUyMjE0JTIyIGZpbGw9JTIyJTIzOWU4NGM4JTIyIHRleHQtYW5jaG9yPSUyMm1pZGRsZSUyMiBkb21pbmFudC1iYXNlbGluZT0lMjJtaWRkbGUlMjIlM0VObyBJbWFnZSUzQy90ZXh0JTNFJTNDL3N2ZyUzRSciPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iZ2FsbGVyeS1jYXJkX19ib2R5Ij4KICAgICAgICA8c3BhbiBjbGFzcz0iZ2FsbGVyeS1jYXJkX19jYXRlZ29yeSI+JHtwLmNhdGVnb3J5fTwvc3Bhbj4KICAgICAgICA8aDMgY2xhc3M9ImdhbGxlcnktY2FyZF9fdGl0bGUiPiR7cC50aXRsZX08L2gzPgogICAgICA8L2Rpdj4KICAgIDwvYT4KICBgKS5qb2luKCcnKTsKfQoKLy8gSW5pdGlhbCByZW5kZXIKcmVuZGVyQWxsUHJvamVjdHMoKTsKCi8vIEhhbmRsZSBGaWx0ZXIgQ2xpY2tzCmZpbHRlckJ0bnMuZm9yRWFjaChidG4gPT4gewogIGJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHsKICAgIGZpbHRlckJ0bnMuZm9yRWFjaChiID0+IGIuY2xhc3NMaXN0LnJlbW92ZSgnYWN0aXZlJykpOwogICAgYnRuLmNsYXNzTGlzdC5hZGQoJ2FjdGl2ZScpOwogICAgcmVuZGVyQWxsUHJvamVjdHMoYnRuLmRhdGFzZXQuZmlsdGVyKTsKICB9KTsKfSk7CgovLyBTZXQgRm9vdGVyIFllYXIKZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3llYXInKS50ZXh0Q29udGVudCA9IG5ldyBEYXRlKCkuZ2V0RnVsbFllYXIoKTs=
+const allProjectsGrid = document.getElementById('all-projects-grid');
+const filterBtns = document.querySelectorAll('.filter-btn');
+
+// Combine FEATURED_PROJECTS and OTHER_PROJECTS into one list
+const ALL_PROJECTS_COMBINED = [...FEATURED_PROJECTS, ...OTHER_PROJECTS];
+
+function renderAllProjects(filter = 'all') {
+  // Filter the combined array based on the selected category
+  const filtered = filter === 'all' 
+    ? ALL_PROJECTS_COMBINED 
+    : ALL_PROJECTS_COMBINED.filter(p => p.category === filter);
+
+  allProjectsGrid.innerHTML = filtered.map(p => `
+    <a href="case-study.html?id=${p.id}" class="gallery-card">
+      <div class="gallery-card__image">
+        <img src="${p.image}" alt="${p.title}" loading="lazy" onerror="this.style.background='#f2eaf5';this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%25%22 height=%22100%25%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23f2eaf5%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%239e84c8%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3ENo Image%3C/text%3E%3C/svg%3E'">
+      </div>
+      <div class="gallery-card__body">
+        <span class="gallery-card__category">${p.category}</span>
+        <h3 class="gallery-card__title">${p.title}</h3>
+      </div>
+    </a>
+  `).join('');
+}
+
+// Initial render
+renderAllProjects();
+
+// Handle Filter Clicks
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderAllProjects(btn.dataset.filter);
+  });
+});
+
+// Set Footer Year
+document.getElementById('year').textContent = new Date().getFullYear();

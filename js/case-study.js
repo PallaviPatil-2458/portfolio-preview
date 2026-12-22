@@ -1,1 +1,280 @@
-Y29uc3QgdXJsUGFyYW1zID0gbmV3IFVSTFNlYXJjaFBhcmFtcyh3aW5kb3cubG9jYXRpb24uc2VhcmNoKTsKY29uc3QgcHJvamVjdElkID0gdXJsUGFyYW1zLmdldCgnaWQnKSB8fCAic3BvdGlmeS1yZWRlc2lnbiI7CmNvbnN0IGFsbFByb2plY3RzID0gWy4uLkZFQVRVUkVEX1BST0pFQ1RTLCAuLi5PVEhFUl9QUk9KRUNUU107CmNvbnN0IHByb2plY3QgPSBhbGxQcm9qZWN0cy5maW5kKHAgPT4gcC5pZCA9PT0gcHJvamVjdElkKTsKCmlmICghcHJvamVjdCkgewogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjYXNlLXN0dWR5LWNvbnRlbnQnKS5pbm5lckhUTUwgPSBgPGgxIGNsYXNzPSJoZXJvX190aXRsZSI+UHJvamVjdCBub3QgZm91bmQuPC9oMT48YSBocmVmPSJwcm9qZWN0cy5odG1sIiBjbGFzcz0iYnRuIGJ0bi0tZ3JhZGllbnQiIHN0eWxlPSJtYXJnaW4tdG9wOjJyZW07Ij5CYWNrIHRvIFByb2plY3RzPC9hPmA7Cn0gZWxzZSB7CiAgCiAgbGV0IGNvbnRlbnRIdG1sID0gJyc7CgogIC8vIC0tLSBBUlRJQ0xFIC8gREVTSUdOIFNZU1RFTSBMQVlPVVQgLS0tCiAgaWYgKHByb2plY3QuaXNBcnRpY2xlICYmIHByb2plY3QuYXJ0aWNsZXMpIHsKICAgIGxldCBhcnRpY2xlc0h0bWwgPSBwcm9qZWN0LmFydGljbGVzLm1hcCgoYXJ0aWNsZSwgaW5kZXgpID0+IHsKICAgICAgY29uc3Qgcm93Q2xhc3MgPSBpbmRleCAlIDIgPT09IDAgPyAiYXJ0aWNsZS1yb3ciIDogImFydGljbGUtcm93IGFydGljbGUtcm93LS1yZXZlcnNlIjsKICAgICAgcmV0dXJuIGAKICAgICAgICA8ZGl2IGNsYXNzPSIke3Jvd0NsYXNzfSI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJhcnRpY2xlLXJvd19faW1hZ2UiPjxpbWcgc3JjPSIke2FydGljbGUuaW1hZ2V9IiBhbHQ9IiR7YXJ0aWNsZS50aXRsZX0iIG9uZXJyb3I9InRoaXMuc3R5bGUuYmFja2dyb3VuZD0nI2YyZWFmNSc7Ij48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImFydGljbGUtcm93X19jb250ZW50Ij4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImFydGljbGUtcm93X19hdXRob3IiPlNvdXJjZTogJHthcnRpY2xlLmF1dGhvcn08L3NwYW4+CiAgICAgICAgICAgIDxoMiBjbGFzcz0iYXJ0aWNsZS1yb3dfX3RpdGxlIj4ke2FydGljbGUudGl0bGV9PC9oMj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iYXJ0aWNsZS1yb3dfX2Jsb2NrIj48aDM+T3ZlcnZpZXc8L2gzPjxwPiR7YXJ0aWNsZS5vdmVydmlld308L3A+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImFydGljbGUtcm93X19ibG9jayI+PGgzPlRoZSBQcm9ibGVtPC9oMz48cD4ke2FydGljbGUucHJvYmxlbX08L3A+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImFydGljbGUtcm93X19ibG9jayI+PGgzPlRoZSBTb2x1dGlvbjwvaDM+PHA+JHthcnRpY2xlLnNvbHV0aW9ufTwvcD48L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICBgOwogICAgfSkuam9pbignJyk7CgogICAgY29udGVudEh0bWwgPSBgCiAgICAgIDxoZWFkZXIgY2xhc3M9ImNzLWhlYWRlciI+CiAgICAgICAgPGEgaHJlZj0icHJvamVjdHMuaHRtbCIgY2xhc3M9ImNzLWJhY2stbGluayI+4oaQIEJhY2sgdG8gV29yazwvYT4KICAgICAgICA8aDEgY2xhc3M9ImNzLXRpdGxlIj4ke3Byb2plY3QudGl0bGV9PC9oMT4KICAgICAgICA8cCBjbGFzcz0iY3Mtc3VidGl0bGUiPiR7cHJvamVjdC5kZXNjcmlwdGlvbn08L3A+CiAgICAgICAgPGRpdiBjbGFzcz0iY3Mtc3RhdHMtcm93IiBzdHlsZT0ibWFyZ2luLXRvcDogM3JlbTsiPgogICAgICAgICAgPGRpdiBjbGFzcz0iY3Mtc3RhdC1ib3giIHN0eWxlPSJib3JkZXItdG9wLWNvbG9yOiB2YXIoLS1hY2NlbnQtYmx1ZSk7Ij48c3BhbiBjbGFzcz0iY3Mtc3RhdC1sYWJlbCI+Um9sZTwvc3Bhbj48c3BhbiBjbGFzcz0iY3Mtc3RhdC12YWx1ZSI+U3lzdGVtIEFyY2hpdGVjdDwvc3Bhbj48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLXN0YXQtYm94IiBzdHlsZT0iYm9yZGVyLXRvcC1jb2xvcjogdmFyKC0tYWNjZW50LXBpbmspOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPkNhdGVnb3J5PC9zcGFuPjxzcGFuIGNsYXNzPSJjcy1zdGF0LXZhbHVlIj5VSSBDb21wb25lbnRzPC9zcGFuPjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iY3Mtc3RhdC1ib3giIHN0eWxlPSJib3JkZXItdG9wLWNvbG9yOiB2YXIoLS1hY2NlbnQtcHVycGxlKTsiPjxzcGFuIGNsYXNzPSJjcy1zdGF0LWxhYmVsIj5EdXJhdGlvbjwvc3Bhbj48c3BhbiBjbGFzcz0iY3Mtc3RhdC12YWx1ZSI+NCBXZWVrczwvc3Bhbj48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLXN0YXQtYm94IiBzdHlsZT0iYm9yZGVyLXRvcC1jb2xvcjogdmFyKC0tYWNjZW50LWJsdWUpOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPlllYXI8L3NwYW4+PHNwYW4gY2xhc3M9ImNzLXN0YXQtdmFsdWUiPjIwMjQ8L3NwYW4+PC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJjcy1zdGF0LWJveCIgc3R5bGU9ImJvcmRlci10b3AtY29sb3I6IHZhcigtLWFjY2VudC1waW5rKTsiPjxzcGFuIGNsYXNzPSJjcy1zdGF0LWxhYmVsIj5Ub29sczwvc3Bhbj48c3BhbiBjbGFzcz0iY3Mtc3RhdC12YWx1ZSI+RmlnbWE8L3NwYW4+PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvaGVhZGVyPgogICAgICA8ZGl2IGNsYXNzPSJhcnRpY2xlLWNvbnRhaW5lciI+JHthcnRpY2xlc0h0bWx9PC9kaXY+CiAgICBgOwogIH0gCiAgLy8gLS0tIFNUQU5EQVJEIENBU0UgU1RVRFkgTEFZT1VUIC0tLQogIGVsc2UgewogICAgCiAgICAvLyAxLiBMb2dvIFNlY3Rpb24KICAgIGxldCBsb2dvSHRtbCA9ICcnOwogICAgaWYgKHByb2plY3QubG9nbykgewogICAgICBsb2dvSHRtbCA9IGAKICAgICAgICA8c2VjdGlvbiBjbGFzcz0iY3Mtc2VjdGlvbiI+CiAgICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPkJyYW5kIElkZW50aXR5PC9oMj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLWxvZ28tY29udGFpbmVyIj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iY3MtbG9nby1pbWFnZS13cmFwIj4KICAgICAgICAgICAgICA8aW1nIHNyYz0iJHtwcm9qZWN0LmxvZ299IiBhbHQ9IiR7cHJvamVjdC50aXRsZX0gTG9nbyIgY2xhc3M9ImNzLWxvZ28taW1nIj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICR7cHJvamVjdC5sb2dvRGVzY3JpcHRpb24gPyBgPHAgY2xhc3M9ImNzLWxvZ28tZGVzYyI+JHtwcm9qZWN0LmxvZ29EZXNjcmlwdGlvbn08L3A+YCA6ICcnfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9zZWN0aW9uPgogICAgICBgOwogICAgfQoKICAgIC8vIDIuIFdlYnNpdGUgTW9ja3VwcyAoMi1Db2x1bW4gR3JpZCkKICAgIGxldCB3ZWJzaXRlTW9ja3Vwc0h0bWwgPSAnJzsKICAgIGlmIChwcm9qZWN0LndlYnNpdGVNb2NrdXBzICYmIHByb2plY3Qud2Vic2l0ZU1vY2t1cHMubGVuZ3RoID4gMCkgewogICAgICB3ZWJzaXRlTW9ja3Vwc0h0bWwgPSBgCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLW1vY2t1cHMtc2VjdGlvbiI+CiAgICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPldlYiBQbGF0Zm9ybSBTY3JlZW5zPC9oMj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLXdlYnNpdGUtZ3JpZCI+CiAgICAgICAgICAgICR7cHJvamVjdC53ZWJzaXRlTW9ja3Vwcy5tYXAoaW1nID0+IHsKICAgICAgICAgICAgICBjb25zdCByYXdOYW1lID0gaW1nLnNwbGl0KCcvJykucG9wKCk7CiAgICAgICAgICAgICAgY29uc3QgbGFiZWwgPSByYXdOYW1lLnNwbGl0KCcuJykuc2hpZnQoKS5yZXBsYWNlKC8tL2csICcgJyk7CiAgICAgICAgICAgICAgcmV0dXJuIGAKICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJjcy1tb2NrdXAtaXRlbSBjcy13ZWJzaXRlLWl0ZW0iPgogICAgICAgICAgICAgICAgJHshcHJvamVjdC5oaWRlTW9ja3VwTGFiZWxzID8gYDxkaXYgY2xhc3M9ImNzLW1vY2t1cC1sYWJlbC10b3AiPiR7bGFiZWx9PC9kaXY+YCA6ICcnfQogICAgICAgICAgICAgICAgPGltZyBzcmM9IiR7aW1nfSIgYWx0PSIke2xhYmVsfSIgbG9hZGluZz0ibGF6eSIgb25lcnJvcj0idGhpcy5zdHlsZS5iYWNrZ3JvdW5kPScjZjJlYWY1JyI+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIGB9KS5qb2luKCcnKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KICAgICAgYDsKICAgIH0KCiAgICAvLyAzLiBTdGFuZGFyZCBNb2NrdXBzIEdyaWQgQU5EL09SIFNlY3Rpb25zCiAgICBsZXQgbW9ja3Vwc0h0bWwgPSAnJzsKICAgIAogICAgLy8gQS4gUmVuZGVyIFN0YW5kYXJkIE1vY2t1cHMgKElmIHRoZXkgZXhpc3QpCiAgICBpZiAocHJvamVjdC5tb2NrdXBzICYmIHByb2plY3QubW9ja3Vwcy5sZW5ndGggPiAwKSB7CiAgICAgIGNvbnN0IGlzU2luZ2xlTW9ja3VwID0gcHJvamVjdC5tb2NrdXBzLmxlbmd0aCA9PT0gMTsKICAgICAgY29uc3QgZ3JpZENsYXNzID0gcHJvamVjdC5pc0Vtb2ppID8gImNzLWVtb2ppLWdyaWQiIDogKGlzU2luZ2xlTW9ja3VwID8gImNzLXNpbmdsZS1ncmlkIiA6ICJjcy1tb2NrdXAtZ3JpZCIpOwogICAgICBjb25zdCBpdGVtQ2xhc3MgPSBwcm9qZWN0LmlzRW1vamkgPyAiY3MtZW1vamktaXRlbSIgOiAiY3MtbW9ja3VwLWl0ZW0iOwogICAgICBjb25zdCBiZ0NsYXNzID0gcHJvamVjdC5ub0JhY2tncm91bmQgPyAiY3Mtbm8tYmciIDogIiI7CgogICAgICBtb2NrdXBzSHRtbCArPSBgCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLW1vY2t1cHMtc2VjdGlvbiI+CiAgICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPiR7cHJvamVjdC5pc0Vtb2ppID8gJ0Vtb2ppIERlc2lnbnMnIDogJ01vYmlsZSBBcHAgU2NyZWVucyd9PC9oMj4KICAgICAgICAgIDxkaXYgY2xhc3M9IiR7Z3JpZENsYXNzfSI+CiAgICAgICAgICAgICR7cHJvamVjdC5tb2NrdXBzLm1hcChpbWcgPT4gewogICAgICAgICAgICAgIGNvbnN0IHJhd05hbWUgPSBpbWcuc3BsaXQoJy8nKS5wb3AoKTsKICAgICAgICAgICAgICBjb25zdCBsYWJlbCA9IHJhd05hbWUuc3BsaXQoJy4nKS5zaGlmdCgpLnJlcGxhY2UoLy0vZywgJyAnKTsKICAgICAgICAgICAgICByZXR1cm4gYAogICAgICAgICAgICAgIDxkaXYgY2xhc3M9IiR7aXRlbUNsYXNzfSAke2JnQ2xhc3N9Ij4KICAgICAgICAgICAgICAgICR7IXByb2plY3QuaGlkZU1vY2t1cExhYmVscyAmJiAhcHJvamVjdC5pc0Vtb2ppID8gYDxkaXYgY2xhc3M9ImNzLW1vY2t1cC1sYWJlbC10b3AiPiR7bGFiZWx9PC9kaXY+YCA6ICcnfQogICAgICAgICAgICAgICAgPGltZyBzcmM9IiR7aW1nfSIgYWx0PSIke2xhYmVsfSIgbG9hZGluZz0ibGF6eSIgb25lcnJvcj0idGhpcy5zdHlsZS5iYWNrZ3JvdW5kPScjZjJlYWY1JyI+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIGB9KS5qb2luKCcnKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KICAgICAgYDsKICAgIH0KCiAgICAvLyBCLiBSZW5kZXIgU2VjdGlvbnMgKElmIHRoZXkgZXhpc3QpCiAgICBpZiAocHJvamVjdC5zZWN0aW9ucyAmJiBwcm9qZWN0LnNlY3Rpb25zLmxlbmd0aCA+IDApIHsKICAgICAgY29uc3Qgc2VjdGlvbnNIdG1sID0gcHJvamVjdC5zZWN0aW9ucy5tYXAoc2VjdGlvbiA9PiB7CiAgICAgICAgCiAgICAgICAgbGV0IGdyaWRDbGFzcyA9ICJjcy1tb2NrdXAtZ3JpZCI7CiAgICAgICAgaWYgKHNlY3Rpb24uZnVsbFdpZHRoKSB7CiAgICAgICAgICBncmlkQ2xhc3MgPSAiY3MtZnVsbHdpZHRoLWdyaWQiOwogICAgICAgIH0gZWxzZSBpZiAoc2VjdGlvbi5pc1N0cmlwKSB7CiAgICAgICAgICBncmlkQ2xhc3MgPSAiY3Mtc3RyaXAtZ3JpZCI7CiAgICAgICAgfQoKICAgICAgICBjb25zdCBiZ0NsYXNzID0gcHJvamVjdC5ub0JhY2tncm91bmQgPyAiY3Mtbm8tYmciIDogIiI7CiAgICAgICAgY29uc3Qgc2VjdGlvblRpdGxlID0gc2VjdGlvbi50aXRsZSA/IGA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPiR7c2VjdGlvbi50aXRsZX08L2gyPmAgOiAnJzsKICAgICAgICBjb25zdCBzZWN0aW9uRGVzYyA9IHNlY3Rpb24uZGVzY3JpcHRpb24gPyBgPHAgY2xhc3M9ImNzLXRleHQiIHN0eWxlPSJtYXJnaW4tYm90dG9tOiAycmVtOyI+JHtzZWN0aW9uLmRlc2NyaXB0aW9ufTwvcD5gIDogJyc7CgogICAgICAgIHJldHVybiBgCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLW1vY2t1cHMtc2VjdGlvbiIgc3R5bGU9Im1hcmdpbi10b3A6IDRyZW07Ij4KICAgICAgICAgICR7c2VjdGlvblRpdGxlfQogICAgICAgICAgJHtzZWN0aW9uRGVzY30KICAgICAgICAgIAogICAgICAgICAgPGRpdiBjbGFzcz0iJHtncmlkQ2xhc3N9Ij4KICAgICAgICAgICAgJHtzZWN0aW9uLmltYWdlcy5tYXAoaW1nID0+IHsKICAgICAgICAgICAgICBjb25zdCByYXdOYW1lID0gaW1nLnNwbGl0KCcvJykucG9wKCk7CiAgICAgICAgICAgICAgY29uc3QgbGFiZWwgPSByYXdOYW1lLnNwbGl0KCcuJykuc2hpZnQoKS5yZXBsYWNlKC8tL2csICcgJyk7CiAgICAgICAgICAgICAgcmV0dXJuIGAKICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJjcy1tb2NrdXAtaXRlbSAke2JnQ2xhc3N9Ij4KICAgICAgICAgICAgICAgICR7IXByb2plY3QuaGlkZU1vY2t1cExhYmVscyA/IGA8ZGl2IGNsYXNzPSJjcy1tb2NrdXAtbGFiZWwtdG9wIj4ke2xhYmVsfTwvZGl2PmAgOiAnJ30KICAgICAgICAgICAgICAgIDxpbWcgc3JjPSIke2ltZ30iIGFsdD0iJHtsYWJlbH0iIGxvYWRpbmc9ImxhenkiIG9uZXJyb3I9InRoaXMuc3R5bGUuYmFja2dyb3VuZD0nI2YyZWFmNSciPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICBgfSkuam9pbignJyl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L3NlY3Rpb24+CiAgICAgIGB9KS5qb2luKCcnKTsKCiAgICAgIG1vY2t1cHNIdG1sICs9IHNlY3Rpb25zSHRtbDsKICAgIH0KCiAgICAvLyA0LiBSZXBvcnRzIFNlY3Rpb24KICAgIGxldCByZXBvcnRzSHRtbCA9ICcnOwogICAgaWYgKHByb2plY3QuZnVsbFdpZHRoTW9ja3VwKSB7CiAgICAgIHJlcG9ydHNIdG1sID0gYAogICAgICAgIDxzZWN0aW9uIGNsYXNzPSJjcy1yZXBvcnRzLXNlY3Rpb24iPgogICAgICAgICAgPGgyIGNsYXNzPSJjcy1zZWN0aW9uLWxhYmVsIj5SZXBvcnRpbmcgJiBBbmFseXRpY3M8L2gyPgogICAgICAgICAgJHtwcm9qZWN0LnJlcG9ydERlc2NyaXB0aW9uID8gYDxwIGNsYXNzPSJjcy10ZXh0IiBzdHlsZT0ibWFyZ2luLWJvdHRvbTogMnJlbTsiPiR7cHJvamVjdC5yZXBvcnREZXNjcmlwdGlvbn08L3A+YCA6ICcnfQogICAgICAgICAgPGRpdiBjbGFzcz0iY3MtZnVsbHdpZHRoLWltYWdlIj4KICAgICAgICAgICAgPGltZyBzcmM9IiR7cHJvamVjdC5mdWxsV2lkdGhNb2NrdXB9IiBhbHQ9IlJlcG9ydGluZyBEYXNoYm9hcmQiPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9zZWN0aW9uPgogICAgICBgOwogICAgfQoKICAgIC8vIDUuIEltcGFjdCBTZWN0aW9uIChXRUIpCiAgICBsZXQgaW1wYWN0SHRtbCA9ICcnOwogICAgaWYgKHByb2plY3QuaW1wYWN0ICYmIHByb2plY3QuaW1wYWN0Lmxlbmd0aCA+IDApIHsKICAgICAgaW1wYWN0SHRtbCA9IGAKICAgICAgICA8c2VjdGlvbiBjbGFzcz0iY3Mtc2VjdGlvbiI+CiAgICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPldlYiBJbXBhY3QgJiBSZXN1bHRzPC9oMj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLWltcGFjdC1ncmlkIj4KICAgICAgICAgICAgJHtwcm9qZWN0LmltcGFjdC5tYXAoaXRlbSA9PiBgCiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iY3MtaW1wYWN0LWJveCI+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0iY3MtaW1wYWN0LW51bSIgc3R5bGU9ImNvbG9yOiAke2l0ZW0uY29sb3IgfHwgJ3ZhcigtLXRleHQtbWFpbiknfTsiPiR7aXRlbS5udW19PC9zcGFuPgogICAgICAgICAgICAgICAgPHA+JHtpdGVtLmRlc2N9PC9wPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICBgKS5qb2luKCcnKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KICAgICAgYDsKICAgIH0KCiAgICAvLyA2LiBNb2JpbGUgQ2xpZW50IERldGFpbHMgJiBNb2JpbGUgSW1wYWN0CiAgICBsZXQgbW9iaWxlQ2xpZW50SHRtbCA9ICcnOwogICAgaWYgKHByb2plY3QubW9iaWxlT3ZlcnZpZXcpIHsKICAgICAgCiAgICAgIGxldCBtb2JpbGVJbXBhY3RIdG1sID0gJyc7CiAgICAgIGlmIChwcm9qZWN0Lm1vYmlsZUltcGFjdCAmJiBwcm9qZWN0Lm1vYmlsZUltcGFjdC5sZW5ndGggPiAwKSB7CiAgICAgICAgbW9iaWxlSW1wYWN0SHRtbCA9IGAKICAgICAgICAgIDxzZWN0aW9uIGNsYXNzPSJjcy1zZWN0aW9uIj4KICAgICAgICAgICAgPGgyIGNsYXNzPSJjcy1zZWN0aW9uLWxhYmVsIj5Nb2JpbGUgSW1wYWN0ICYgUmVzdWx0czwvaDI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLWltcGFjdC1ncmlkIj4KICAgICAgICAgICAgICAke3Byb2plY3QubW9iaWxlSW1wYWN0Lm1hcChpdGVtID0+IGAKICAgICAgICAgICAgICAgIDxkaXYgY2xhc3M9ImNzLWltcGFjdC1ib3giPgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0iY3MtaW1wYWN0LW51bSIgc3R5bGU9ImNvbG9yOiAke2l0ZW0uY29sb3IgfHwgJ3ZhcigtLXRleHQtbWFpbiknfTsiPiR7aXRlbS5udW19PC9zcGFuPgogICAgICAgICAgICAgICAgICA8cD4ke2l0ZW0uZGVzY308L3A+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICBgKS5qb2luKCcnKX0KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgYDsKICAgICAgfQoKICAgICAgbW9iaWxlQ2xpZW50SHRtbCA9IGAKICAgICAgICA8ZGl2IGNsYXNzPSJjcy1jbGllbnQtZGl2aWRlciI+CiAgICAgICAgICA8c3Bhbj5NT0JJTEUgQ0xJRU5UIFBST0pFQ1Q8L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLXNlY3Rpb24iPgogICAgICAgICAgPGgyIGNsYXNzPSJjcy1zZWN0aW9uLWxhYmVsIj5Nb2JpbGUgT3ZlcnZpZXc8L2gyPgogICAgICAgICAgPHAgY2xhc3M9ImNzLXRleHQiPiR7cHJvamVjdC5tb2JpbGVPdmVydmlld308L3A+CiAgICAgICAgPC9zZWN0aW9uPgogICAgICAgIDxzZWN0aW9uIGNsYXNzPSJjcy1zZWN0aW9uIj4KICAgICAgICAgIDxoMiBjbGFzcz0iY3Mtc2VjdGlvbi1sYWJlbCI+TW9iaWxlIFByb2JsZW08L2gyPgogICAgICAgICAgPHAgY2xhc3M9ImNzLXRleHQiPiR7cHJvamVjdC5tb2JpbGVQcm9ibGVtfTwvcD4KICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLXNlY3Rpb24iPgogICAgICAgICAgPGgyIGNsYXNzPSJjcy1zZWN0aW9uLWxhYmVsIj5Nb2JpbGUgU29sdXRpb248L2gyPgogICAgICAgICAgPHAgY2xhc3M9ImNzLXRleHQiPiR7cHJvamVjdC5tb2JpbGVTb2x1dGlvbn08L3A+CiAgICAgICAgPC9zZWN0aW9uPgogICAgICAgIAogICAgICAgICR7bW9iaWxlSW1wYWN0SHRtbH0KICAgICAgYDsKICAgIH0KCiAgICAvLyAtLS0gQVNTRU1CTEUgUEFHRSBJTiBDVVNUT00gT1JERVIgLS0tCiAgICBjb250ZW50SHRtbCA9IGAKICAgICAgPGhlYWRlciBjbGFzcz0iY3MtaGVhZGVyIj4KICAgICAgICA8YSBocmVmPSJwcm9qZWN0cy5odG1sIiBjbGFzcz0iY3MtYmFjay1saW5rIj7ihpAgQmFjayB0byBXb3JrPC9hPgogICAgICAgIDxoMSBjbGFzcz0iY3MtdGl0bGUiPiR7cHJvamVjdC50aXRsZX08L2gxPgogICAgICAgIDxwIGNsYXNzPSJjcy1zdWJ0aXRsZSI+JHtwcm9qZWN0LmRlc2NyaXB0aW9ufTwvcD4KICAgICAgPC9oZWFkZXI+CgogICAgICA8ZGl2IGNsYXNzPSJjcy1oZXJvLWltYWdlIj4KICAgICAgICA8aW1nIHNyYz0iJHtwcm9qZWN0LmltYWdlfSIgYWx0PSIke3Byb2plY3QudGl0bGV9IiBvbmVycm9yPSJ0aGlzLnN0eWxlLmJhY2tncm91bmQ9JyNmMmVhZjUnIj4KICAgICAgPC9kaXY+CiAgICAgIAogICAgICA8ZGl2IGNsYXNzPSJjcy1zdGF0cy1yb3ciPgogICAgICAgIDxkaXYgY2xhc3M9ImNzLXN0YXQtYm94IiBzdHlsZT0iYm9yZGVyLXRvcC1jb2xvcjogdmFyKC0tYWNjZW50LWJsdWUpOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPlJvbGU8L3NwYW4+PHNwYW4gY2xhc3M9ImNzLXN0YXQtdmFsdWUiPiR7cHJvamVjdC5yb2xlIHx8ICdEZXNpZ25lcid9PC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNzLXN0YXQtYm94IiBzdHlsZT0iYm9yZGVyLXRvcC1jb2xvcjogdmFyKC0tYWNjZW50LXBpbmspOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPkNsaWVudDwvc3Bhbj48c3BhbiBjbGFzcz0iY3Mtc3RhdC12YWx1ZSI+JHtwcm9qZWN0LmNsaWVudCB8fCAnUGVyc29uYWwnfTwvc3Bhbj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJjcy1zdGF0LWJveCIgc3R5bGU9ImJvcmRlci10b3AtY29sb3I6IHZhcigtLWFjY2VudC1wdXJwbGUpOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPkR1cmF0aW9uPC9zcGFuPjxzcGFuIGNsYXNzPSJjcy1zdGF0LXZhbHVlIj4ke3Byb2plY3QuZHVyYXRpb24gfHwgJzQgV2Vla3MnfTwvc3Bhbj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJjcy1zdGF0LWJveCIgc3R5bGU9ImJvcmRlci10b3AtY29sb3I6IHZhcigtLWFjY2VudC1ibHVlKTsiPjxzcGFuIGNsYXNzPSJjcy1zdGF0LWxhYmVsIj5ZZWFyPC9zcGFuPjxzcGFuIGNsYXNzPSJjcy1zdGF0LXZhbHVlIj4ke3Byb2plY3QueWVhciB8fCAnMjAyNCd9PC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNzLXN0YXQtYm94IiBzdHlsZT0iYm9yZGVyLXRvcC1jb2xvcjogdmFyKC0tYWNjZW50LXBpbmspOyI+PHNwYW4gY2xhc3M9ImNzLXN0YXQtbGFiZWwiPlRvb2xzPC9zcGFuPjxzcGFuIGNsYXNzPSJjcy1zdGF0LXZhbHVlIj4ke3Byb2plY3QudG9vbHMgfHwgJ0ZpZ21hJ308L3NwYW4+PC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPCEtLSAxLiBXRUIgQ0xJRU5UIERFVEFJTFMgLS0+CiAgICAgIDxzZWN0aW9uIGNsYXNzPSJjcy1zZWN0aW9uIj4KICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPk92ZXJ2aWV3PC9oMj4KICAgICAgICA8cCBjbGFzcz0iY3MtdGV4dCI+JHtwcm9qZWN0Lm92ZXJ2aWV3IHx8ICdObyBvdmVydmlldyBwcm92aWRlZC4nfTwvcD4KICAgICAgPC9zZWN0aW9uPgoKICAgICAgPHNlY3Rpb24gY2xhc3M9ImNzLXNlY3Rpb24iPgogICAgICAgIDxoMiBjbGFzcz0iY3Mtc2VjdGlvbi1sYWJlbCI+VGhlIFByb2JsZW08L2gyPgogICAgICAgIDxwIGNsYXNzPSJjcy10ZXh0Ij4ke3Byb2plY3QucHJvYmxlbSB8fCAnTm8gcHJvYmxlbSBzdGF0ZW1lbnQgcHJvdmlkZWQuJ308L3A+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxzZWN0aW9uIGNsYXNzPSJjcy1zZWN0aW9uIj4KICAgICAgICA8aDIgY2xhc3M9ImNzLXNlY3Rpb24tbGFiZWwiPlRoZSBTb2x1dGlvbjwvaDI+CiAgICAgICAgPHAgY2xhc3M9ImNzLXRleHQiPiR7cHJvamVjdC5zb2x1dGlvbiB8fCAnTm8gc29sdXRpb24gcHJvdmlkZWQuJ308L3A+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgICR7bG9nb0h0bWx9CiAgICAgICR7aW1wYWN0SHRtbH0KICAgICAgCiAgICAgIDwhLS0gMi4gV0VCIE1PQ0tVUFMgLS0+CiAgICAgICR7d2Vic2l0ZU1vY2t1cHNIdG1sfQoKICAgICAgPCEtLSAzLiBNT0JJTEUgQ0xJRU5UIERFVEFJTFMgJiBJTVBBQ1QgLS0+CiAgICAgICR7bW9iaWxlQ2xpZW50SHRtbH0KCiAgICAgIDwhLS0gNC4gTU9CSUxFIE1PQ0tVUFMgJiBTRUNUSU9OUyAtLT4KICAgICAgJHttb2NrdXBzSHRtbH0KCiAgICAgICR7cmVwb3J0c0h0bWx9CiAgICBgOwogIH0KCiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2Nhc2Utc3R1ZHktY29udGVudCcpLmlubmVySFRNTCA9IGNvbnRlbnRIdG1sICsgYAogICAgPGRpdiBjbGFzcz0iY3MtbmV4dC1zdGVwcyI+PGEgaHJlZj0icHJvamVjdHMuaHRtbCIgY2xhc3M9ImJ0biBidG4tLWdyYWRpZW50Ij5WaWV3IEFsbCBQcm9qZWN0cyDihpI8L2E+PC9kaXY+CiAgYDsKfQ==
+const urlParams = new URLSearchParams(window.location.search);
+const projectId = urlParams.get('id') || "spotify-redesign";
+const allProjects = [...FEATURED_PROJECTS, ...OTHER_PROJECTS];
+const project = allProjects.find(p => p.id === projectId);
+
+if (!project) {
+  document.getElementById('case-study-content').innerHTML = `<h1 class="hero__title">Project not found.</h1><a href="projects.html" class="btn btn--gradient" style="margin-top:2rem;">Back to Projects</a>`;
+} else {
+  
+  let contentHtml = '';
+
+  // --- ARTICLE / DESIGN SYSTEM LAYOUT ---
+  if (project.isArticle && project.articles) {
+    let articlesHtml = project.articles.map((article, index) => {
+      const rowClass = index % 2 === 0 ? "article-row" : "article-row article-row--reverse";
+      return `
+        <div class="${rowClass}">
+          <div class="article-row__image"><img src="${article.image}" alt="${article.title}" onerror="this.style.background='#f2eaf5';"></div>
+          <div class="article-row__content">
+            <span class="article-row__author">Source: ${article.author}</span>
+            <h2 class="article-row__title">${article.title}</h2>
+            <div class="article-row__block"><h3>Overview</h3><p>${article.overview}</p></div>
+            <div class="article-row__block"><h3>The Problem</h3><p>${article.problem}</p></div>
+            <div class="article-row__block"><h3>The Solution</h3><p>${article.solution}</p></div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    contentHtml = `
+      <header class="cs-header">
+        <a href="projects.html" class="cs-back-link">← Back to Work</a>
+        <h1 class="cs-title">${project.title}</h1>
+        <p class="cs-subtitle">${project.description}</p>
+        <div class="cs-stats-row" style="margin-top: 3rem;">
+          <div class="cs-stat-box" style="border-top-color: var(--accent-blue);"><span class="cs-stat-label">Role</span><span class="cs-stat-value">System Architect</span></div>
+          <div class="cs-stat-box" style="border-top-color: var(--accent-pink);"><span class="cs-stat-label">Category</span><span class="cs-stat-value">UI Components</span></div>
+          <div class="cs-stat-box" style="border-top-color: var(--accent-purple);"><span class="cs-stat-label">Duration</span><span class="cs-stat-value">4 Weeks</span></div>
+          <div class="cs-stat-box" style="border-top-color: var(--accent-blue);"><span class="cs-stat-label">Year</span><span class="cs-stat-value">2024</span></div>
+          <div class="cs-stat-box" style="border-top-color: var(--accent-pink);"><span class="cs-stat-label">Tools</span><span class="cs-stat-value">Figma</span></div>
+        </div>
+      </header>
+      <div class="article-container">${articlesHtml}</div>
+    `;
+  } 
+  // --- STANDARD CASE STUDY LAYOUT ---
+  else {
+    
+    // 1. Logo Section
+    let logoHtml = '';
+    if (project.logo) {
+      logoHtml = `
+        <section class="cs-section">
+          <h2 class="cs-section-label">Brand Identity</h2>
+          <div class="cs-logo-container">
+            <div class="cs-logo-image-wrap">
+              <img src="${project.logo}" alt="${project.title} Logo" class="cs-logo-img">
+            </div>
+            ${project.logoDescription ? `<p class="cs-logo-desc">${project.logoDescription}</p>` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    // 2. Website Mockups (2-Column Grid)
+    let websiteMockupsHtml = '';
+    if (project.websiteMockups && project.websiteMockups.length > 0) {
+      websiteMockupsHtml = `
+        <section class="cs-mockups-section">
+          <h2 class="cs-section-label">Web Platform Screens</h2>
+          <div class="cs-website-grid">
+            ${project.websiteMockups.map(img => {
+              const rawName = img.split('/').pop();
+              const label = rawName.split('.').shift().replace(/-/g, ' ');
+              return `
+              <div class="cs-mockup-item cs-website-item">
+                ${!project.hideMockupLabels ? `<div class="cs-mockup-label-top">${label}</div>` : ''}
+                <img src="${img}" alt="${label}" loading="lazy" onerror="this.style.background='#f2eaf5'">
+              </div>
+            `}).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // 3. Standard Mockups Grid AND/OR Sections
+    let mockupsHtml = '';
+    
+    // A. Render Standard Mockups (If they exist)
+    if (project.mockups && project.mockups.length > 0) {
+      const isSingleMockup = project.mockups.length === 1;
+      const gridClass = project.isEmoji ? "cs-emoji-grid" : (isSingleMockup ? "cs-single-grid" : "cs-mockup-grid");
+      const itemClass = project.isEmoji ? "cs-emoji-item" : "cs-mockup-item";
+      const bgClass = project.noBackground ? "cs-no-bg" : "";
+
+      mockupsHtml += `
+        <section class="cs-mockups-section">
+          <h2 class="cs-section-label">${project.isEmoji ? 'Emoji Designs' : 'Mobile App Screens'}</h2>
+          <div class="${gridClass}">
+            ${project.mockups.map(img => {
+              const rawName = img.split('/').pop();
+              const label = rawName.split('.').shift().replace(/-/g, ' ');
+              return `
+              <div class="${itemClass} ${bgClass}">
+                ${!project.hideMockupLabels && !project.isEmoji ? `<div class="cs-mockup-label-top">${label}</div>` : ''}
+                <img src="${img}" alt="${label}" loading="lazy" onerror="this.style.background='#f2eaf5'">
+              </div>
+            `}).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // B. Render Sections (If they exist)
+    if (project.sections && project.sections.length > 0) {
+      const sectionsHtml = project.sections.map(section => {
+        
+        let gridClass = "cs-mockup-grid";
+        if (section.fullWidth) {
+          gridClass = "cs-fullwidth-grid";
+        } else if (section.isStrip) {
+          gridClass = "cs-strip-grid";
+        }
+
+        const bgClass = project.noBackground ? "cs-no-bg" : "";
+        const sectionTitle = section.title ? `<h2 class="cs-section-label">${section.title}</h2>` : '';
+        const sectionDesc = section.description ? `<p class="cs-text" style="margin-bottom: 2rem;">${section.description}</p>` : '';
+
+        return `
+        <section class="cs-mockups-section" style="margin-top: 4rem;">
+          ${sectionTitle}
+          ${sectionDesc}
+          
+          <div class="${gridClass}">
+            ${section.images.map(img => {
+              const rawName = img.split('/').pop();
+              const label = rawName.split('.').shift().replace(/-/g, ' ');
+              return `
+              <div class="cs-mockup-item ${bgClass}">
+                ${!project.hideMockupLabels ? `<div class="cs-mockup-label-top">${label}</div>` : ''}
+                <img src="${img}" alt="${label}" loading="lazy" onerror="this.style.background='#f2eaf5'">
+              </div>
+            `}).join('')}
+          </div>
+        </section>
+      `}).join('');
+
+      mockupsHtml += sectionsHtml;
+    }
+
+    // 4. Reports Section
+    let reportsHtml = '';
+    if (project.fullWidthMockup) {
+      reportsHtml = `
+        <section class="cs-reports-section">
+          <h2 class="cs-section-label">Reporting & Analytics</h2>
+          ${project.reportDescription ? `<p class="cs-text" style="margin-bottom: 2rem;">${project.reportDescription}</p>` : ''}
+          <div class="cs-fullwidth-image">
+            <img src="${project.fullWidthMockup}" alt="Reporting Dashboard">
+          </div>
+        </section>
+      `;
+    }
+
+    // 5. Impact Section (WEB)
+    let impactHtml = '';
+    if (project.impact && project.impact.length > 0) {
+      impactHtml = `
+        <section class="cs-section">
+          <h2 class="cs-section-label">Web Impact & Results</h2>
+          <div class="cs-impact-grid">
+            ${project.impact.map(item => `
+              <div class="cs-impact-box">
+                <span class="cs-impact-num" style="color: ${item.color || 'var(--text-main)'};">${item.num}</span>
+                <p>${item.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // 6. Mobile Client Details & Mobile Impact
+    let mobileClientHtml = '';
+    if (project.mobileOverview) {
+      
+      let mobileImpactHtml = '';
+      if (project.mobileImpact && project.mobileImpact.length > 0) {
+        mobileImpactHtml = `
+          <section class="cs-section">
+            <h2 class="cs-section-label">Mobile Impact & Results</h2>
+            <div class="cs-impact-grid">
+              ${project.mobileImpact.map(item => `
+                <div class="cs-impact-box">
+                  <span class="cs-impact-num" style="color: ${item.color || 'var(--text-main)'};">${item.num}</span>
+                  <p>${item.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      mobileClientHtml = `
+        <div class="cs-client-divider">
+          <span>MOBILE CLIENT PROJECT</span>
+        </div>
+        <section class="cs-section">
+          <h2 class="cs-section-label">Mobile Overview</h2>
+          <p class="cs-text">${project.mobileOverview}</p>
+        </section>
+        <section class="cs-section">
+          <h2 class="cs-section-label">Mobile Problem</h2>
+          <p class="cs-text">${project.mobileProblem}</p>
+        </section>
+        <section class="cs-section">
+          <h2 class="cs-section-label">Mobile Solution</h2>
+          <p class="cs-text">${project.mobileSolution}</p>
+        </section>
+        
+        ${mobileImpactHtml}
+      `;
+    }
+
+    // --- ASSEMBLE PAGE IN CUSTOM ORDER ---
+    contentHtml = `
+      <header class="cs-header">
+        <a href="projects.html" class="cs-back-link">← Back to Work</a>
+        <h1 class="cs-title">${project.title}</h1>
+        <p class="cs-subtitle">${project.description}</p>
+      </header>
+
+      <div class="cs-hero-image">
+        <img src="${project.image}" alt="${project.title}" onerror="this.style.background='#f2eaf5'">
+      </div>
+      
+      <div class="cs-stats-row">
+        <div class="cs-stat-box" style="border-top-color: var(--accent-blue);"><span class="cs-stat-label">Role</span><span class="cs-stat-value">${project.role || 'Designer'}</span></div>
+        <div class="cs-stat-box" style="border-top-color: var(--accent-pink);"><span class="cs-stat-label">Client</span><span class="cs-stat-value">${project.client || 'Personal'}</span></div>
+        <div class="cs-stat-box" style="border-top-color: var(--accent-purple);"><span class="cs-stat-label">Duration</span><span class="cs-stat-value">${project.duration || '4 Weeks'}</span></div>
+        <div class="cs-stat-box" style="border-top-color: var(--accent-blue);"><span class="cs-stat-label">Year</span><span class="cs-stat-value">${project.year || '2024'}</span></div>
+        <div class="cs-stat-box" style="border-top-color: var(--accent-pink);"><span class="cs-stat-label">Tools</span><span class="cs-stat-value">${project.tools || 'Figma'}</span></div>
+      </div>
+
+      <!-- 1. WEB CLIENT DETAILS -->
+      <section class="cs-section">
+        <h2 class="cs-section-label">Overview</h2>
+        <p class="cs-text">${project.overview || 'No overview provided.'}</p>
+      </section>
+
+      <section class="cs-section">
+        <h2 class="cs-section-label">The Problem</h2>
+        <p class="cs-text">${project.problem || 'No problem statement provided.'}</p>
+      </section>
+
+      <section class="cs-section">
+        <h2 class="cs-section-label">The Solution</h2>
+        <p class="cs-text">${project.solution || 'No solution provided.'}</p>
+      </section>
+
+      ${logoHtml}
+      ${impactHtml}
+      
+      <!-- 2. WEB MOCKUPS -->
+      ${websiteMockupsHtml}
+
+      <!-- 3. MOBILE CLIENT DETAILS & IMPACT -->
+      ${mobileClientHtml}
+
+      <!-- 4. MOBILE MOCKUPS & SECTIONS -->
+      ${mockupsHtml}
+
+      ${reportsHtml}
+    `;
+  }
+
+  document.getElementById('case-study-content').innerHTML = contentHtml + `
+    <div class="cs-next-steps"><a href="projects.html" class="btn btn--gradient">View All Projects →</a></div>
+  `;
+}
