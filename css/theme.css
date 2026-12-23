@@ -332,3 +332,13 @@ html, body { overflow-x: clip; }
     .stat-large__label { font-size: 0.88rem; margin-bottom: 0.3rem; }
     .stat-large__desc { font-size: 0.78rem; line-height: 1.45; }
   }
+
+
+  /* ---- tighter card spacing on phones ---- */
+  @media (max-width: 768px) {
+    .hero__stats { gap: 0.6rem; }
+    .stat-card { padding: 1.1rem 1rem; border-radius: 14px; }
+    .stat-card__num { font-size: 1.7rem; }
+    .certs-grid { gap: 0.7rem; }
+    .experience-grid { gap: 0.7rem; }
+  }

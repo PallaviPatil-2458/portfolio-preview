@@ -2,6 +2,7 @@
 // Content is visible by default; each block animates in the moment it
 // approaches the viewport, so nothing can ever sit blank.
 (function () {
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   // preview hook: index.html?menu=1 opens the floating menu (for testing)
   if (document.querySelector('.nav') && /\bmenu=1\b/.test(location.search)) {
     document.querySelector('.nav').classList.add('open');
@@ -59,7 +60,7 @@
   ['wheel', 'touchstart', 'keydown'].forEach(function (ev) {
     window.addEventListener(ev, function () { anchorActive = false; }, { passive: true });
   });
-  window.addEventListener('load', function () { bindImageReanchor(); settleHash(); });
+  window.addEventListener('load', function () { bindImageReanchor(); settleHash(); if (!location.hash) window.scrollTo(0, 0); });
   window.addEventListener('hashchange', settleHash);
   bindImageReanchor();
 
