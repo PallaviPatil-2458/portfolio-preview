@@ -314,5 +314,21 @@ html, body { overflow-x: clip; }
       letter-spacing: 0.09em;
       text-align: center;
       box-shadow: none;
+      color: #3e5c4b;
+      background: #f2f7f3;
     }
+  }
+
+
+  /* ---- impact stat cards: compact on phones, always inside the margins ---- */
+  @media (max-width: 640px) {
+    .stats-large-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+    .stat-large {
+      padding: 1.3rem 1.1rem;
+      border-radius: 14px;
+      min-width: 0;
+    }
+    .stat-large__num { font-size: 2.1rem; }
+    .stat-large__label { font-size: 0.88rem; margin-bottom: 0.3rem; }
+    .stat-large__desc { font-size: 0.78rem; line-height: 1.45; }
   }
