@@ -44,6 +44,8 @@
     if (!location.hash) return;
     var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (t) t.scrollIntoView({ block: 'start' });
+    // drop the hash afterwards so a refresh always starts at the top
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   }
   window.addEventListener('load', settleHash);
   window.addEventListener('hashchange', settleHash);
