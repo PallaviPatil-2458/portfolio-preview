@@ -245,6 +245,8 @@ html, body { overflow-x: clip; }
       aspect-ratio: auto !important;
       width: 100%;
       max-width: 100%;
+      height: 150px;
+      align-self: start;
       border-radius: 12px;
     }
     .project-card__image img {
