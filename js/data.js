@@ -13,6 +13,7 @@ const FEATURED_PROJECTS = [
     id: "spotify-redesign",
     title: "Spotify ReDesign — UX/UI Concept",
     image: "img/Spotify_ReDesign-Splash-Screen.png",
+    ar: "428/926",
     category: "UI/UX",
     description: "A comprehensive conceptual redesign of the Spotify mobile app, focusing on improved music discovery, streamlined navigation, and a refined dark mode aesthetic.",
     tags: ["Mobile App", "Music", "Redesign"],
@@ -63,7 +64,8 @@ const FEATURED_PROJECTS = [
     year: "2024", 
     tools: "Figma, Illustrator",
     
-    image: "img/Healthcare-app-Spalsh-screen.png", 
+    image: "img/Healthcare-app-Spalsh-screen.png",
+    ar: "360/800", 
     link: "case-study.html?id=healthcare-app",
     
     overview: "The Healthcare App was designed to solve a critical problem in modern healthcare: fragmentation. Patients often have to use one app to book a doctor, another to order prescriptions, and a third to view lab reports. This project aimed to unify the entire patient journey into a single, intuitive mobile platform. I focused heavily on creating a calming, trustworthy visual language using soft blues and whites, which are known to reduce patient anxiety. The design prioritizes accessibility, ensuring that elderly patients or those feeling unwell can easily navigate the app. From booking a top doctor to ordering an ambulance in an emergency, every feature was designed to be just a few taps away.",
@@ -103,6 +105,7 @@ const FEATURED_PROJECTS = [
     tools: "Figma, Illustrator",
     hideMockupLabels: true,
     image: "img/Golobe---Travel-agency-website-Golobe---Thumbnail---1.jpg",
+    ar: "1000/600",
     link: "case-study.html?id=golbe-travel",
     
     overview: "Golobe was conceived as a premium digital storefront for a modern travel agency. The travel industry is highly competitive, and users are often overwhelmed by the sheer number of options when booking flights and hotels. The goal of this project was to create a clean, inspiring, and highly intuitive web experience that cuts through the noise. I focused on designing a strong visual hierarchy that prioritizes high-quality destination imagery, while ensuring the booking flows for flights and hotels are as frictionless as possible. The final design establishes Golobe as a trustworthy, aspirational brand for both leisure and business travelers, reducing the anxiety often associated with planning complex trips.",
@@ -162,7 +165,8 @@ const FEATURED_PROJECTS = [
     category: "UI Design",
     description: "A premium mobile ordering application for a local coffee shop chain, featuring a seamless FaceID login, personalized member tiers, and quick re-order functionality.",
     tags: ["Mobile App", "Food & Beverage", "UI Design", "E-commerce"],
-    image: "img/Coffee-Shop-App-Design-UI-Main.png", 
+    image: "img/Coffee-Shop-App-Design-UI-Main.png",
+    ar: "1000/671", 
     link: "case-study.html?id=coffee-shop-app",
     role: "Lead UI/UX Designer",
     client: "Artisan Coffee Chain",
@@ -265,7 +269,8 @@ const FEATURED_PROJECTS = [
     category: "Graphic Design",
     description: "A cohesive series of custom vector illustrations and templates designed for high-engagement social media campaigns.",
     tags: ["Graphic Design", "Social Media", "Illustration"],
-    image: "https://pallavi-patil-ux.netlify.app/assets/images/projects/Social Media Posts with Illustrations/1.png",
+    image: "img/Social-Media-Posts-with-Illustrations-Cover.png",
+    ar: "1000/500",
     link: "case-study.html?id=social-media-illustrations"
   }
 ];
