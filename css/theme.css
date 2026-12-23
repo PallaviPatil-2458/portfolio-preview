@@ -90,12 +90,60 @@ h1, h2, h3 { letter-spacing: -.025em; }
 .philosophy-quote { font-size: clamp(1.5rem, 5.5vw, 2.8rem); line-height: 1.35; }
 .philosophy-quote em { font-size: 1.22em; }
 
-/* nav: on small screens the menu button sits top-right, clear of all content */
+/* nav on phones: a floating round button in the top-right corner, and the
+   menu opens as its own floating card with every option visible */
 @media (max-width: 860px) {
-  .nav { justify-content: flex-end; top: 1rem; padding: 0 1rem; }
-  .nav__burger { box-shadow: 0 10px 26px rgba(60,60,70,.16); }
-  .hero { padding: 7.5rem 0 4rem; }
-  .nav.open .nav__pill { left: auto; right: 1rem; transform: none; }
+  .nav {
+    position: fixed;
+    top: calc(0.65rem + env(safe-area-inset-top, 0px));
+    right: calc(0.65rem + env(safe-area-inset-right, 0px));
+    left: auto;
+    bottom: auto;
+    justify-content: flex-end;
+    padding: 0;
+    pointer-events: none;
+  }
+  .nav__burger {
+    display: flex; align-items: center; justify-content: center;
+    width: 48px; height: 48px; border-radius: 999px;
+    background: rgba(255,255,255,.92);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 10px 30px rgba(60,60,70,.18);
+    font-size: 1.15rem;
+    pointer-events: auto;
+    transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease;
+  }
+  .nav__burger:hover { transform: scale(1.06); box-shadow: 0 14px 34px rgba(60,60,70,.22); }
+  .nav__burger:active { transform: scale(.94); }
+  .nav.open .nav__pill {
+    display: flex; flex-direction: column;
+    position: absolute; top: 58px; right: 0; left: auto;
+    transform: none;
+    width: min(72vw, 240px);
+    border-radius: 22px;
+    padding: 0.55rem;
+    gap: 2px;
+    background: rgba(255,255,255,.95);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 24px 50px rgba(45,31,72,.16);
+    pointer-events: auto;
+    animation: menu-pop .32s cubic-bezier(.34,1.56,.64,1) both;
+    transform-origin: top right;
+  }
+  .nav.open .nav__link {
+    display: block; width: 100%;
+    text-align: left;
+    padding: 0.7rem 0.95rem;
+    border-radius: 14px;
+    font-weight: 600;
+  }
+  .nav.open .nav__btn-gradient { margin-top: 0.35rem; text-align: center; border-radius: 14px; }
+}
+@keyframes menu-pop {
+  from { opacity: 0; transform: scale(.92) translateY(-6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 /* consistent vertical rhythm on tablets and phones */
