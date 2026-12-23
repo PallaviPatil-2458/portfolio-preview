@@ -3,7 +3,6 @@
    Presentation only: colours, fonts, cards, buttons,
    photo card, scroll animations. Loaded last.
    ============================================ */
-@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Caveat:wght@600;700&family=Space+Mono:wght@400;700&display=swap');
 
 :root {
   --bg-main: #faf6f1;
@@ -76,3 +75,74 @@ h1, h2, h3 { letter-spacing: -.025em; }
   .arch, .burst { animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+
+/* ============================================
+   RESPONSIVE SPACING + MOTION POLISH
+   Loaded last: keeps every heading, paragraph
+   and card comfortable on any screen size.
+   ============================================ */
+
+/* fluid type: headings scale with the screen, never overflow */
+.hero__title { font-size: clamp(2.5rem, 9.5vw, 5.2rem); line-height: 1.02; }
+.section-title { font-size: clamp(2rem, 6.5vw, 4rem); }
+.footer-title { font-size: clamp(2.1rem, 7.5vw, 5rem); }
+.philosophy-quote { font-size: clamp(1.5rem, 5.5vw, 2.8rem); line-height: 1.35; }
+.philosophy-quote em { font-size: 1.22em; }
+
+/* nav: on small screens the menu button sits top-right, clear of all content */
+@media (max-width: 860px) {
+  .nav { justify-content: flex-end; top: 1rem; padding: 0 1rem; }
+  .nav__burger { box-shadow: 0 10px 26px rgba(60,60,70,.16); }
+  .hero { padding: 7.5rem 0 4rem; }
+  .nav.open .nav__pill { left: auto; right: 1rem; transform: none; }
+}
+
+/* consistent vertical rhythm on tablets and phones */
+@media (max-width: 768px) {
+  .philosophy-section, .work-section, .experience-section, .skills-section, .certs-section, .impact-section { padding: 4.25rem 0; }
+  .footer-section { padding: 5.5rem 0 2.5rem; }
+  .hero__content { margin-bottom: 2.75rem; }
+  .hero__stats { gap: .75rem; }
+  .hero__subtitle { margin-bottom: 1.75rem; }
+  .section-title { margin-bottom: 2rem; }
+  .section-label { margin-bottom: 1.25rem; }
+  .skills-left, .skills-right { padding: 1.75rem; }
+  .stat-large { padding: 2rem; }
+  .footer-links { gap: .75rem; margin-bottom: 2.5rem; }
+  .footer-socials { gap: 1.25rem; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 1.1rem; }
+  .stat-card { padding: 1.5rem 1.25rem; }
+  .stat-card__num { font-size: clamp(2rem, 8vw, 3rem); }
+  .project-card__body { padding: 1.5rem; }
+  .project-card__image { min-height: 240px; }
+  .cert-card, .exp-card { padding: 1.5rem; }
+  .trait-box { padding: 1.15rem .9rem; }
+  .gallery-card__body { padding: 1.15rem; }
+  .exp-card__bullets { font-size: .9rem; }
+  .footer-bottom { padding-top: 1.25rem; }
+}
+
+/* motion polish: hover lifts, image zoom, gradient slide */
+@media (hover: hover) and (pointer: fine) {
+  .project-card, .exp-card, .cert-card, .gallery-card, .stat-large, .skills-card {
+    transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s cubic-bezier(.22,1,.36,1);
+  }
+  .project-card:hover, .exp-card:hover, .cert-card:hover, .gallery-card:hover, .stat-large:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .project-card__image img, .gallery-card img { transition: transform .6s cubic-bezier(.22,1,.36,1); }
+  .project-card:hover .project-card__image img, .gallery-card:hover img { transform: scale(1.045); }
+}
+.btn { transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s cubic-bezier(.22,1,.36,1); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(190,170,220,.35); }
+.btn:active { transform: translateY(0); }
+.btn--gradient { background-size: 160% 100%; }
+.btn--gradient:hover { background-position: 100% 0; }
+.nav__link, .nav__btn-gradient { transition: background-color .2s ease, color .2s ease, transform .2s ease; }
+.nav__link:hover { background: var(--bg-soft); }
+@keyframes floaty { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-12px) rotate(9deg); } }
+.burst.b1 { animation: spin 12s linear infinite; }
+.burst.b2 { animation: floaty 6s ease-in-out .8s infinite; }
+.burst.b3 { animation: floaty 7s ease-in-out 1.6s infinite; }
