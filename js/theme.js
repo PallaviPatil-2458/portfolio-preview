@@ -61,7 +61,12 @@
   ['wheel', 'touchstart', 'keydown'].forEach(function (ev) {
     window.addEventListener(ev, function () { anchorActive = false; }, { passive: true });
   });
-  window.addEventListener('load', function () { bindImageReanchor(); settleHash(); if (!location.hash) window.scrollTo(0, 0); });
+  window.addEventListener('load', function () {
+    var hadHash = !!location.hash;
+    bindImageReanchor();
+    settleHash();
+    if (!hadHash) window.scrollTo(0, 0);
+  });
   window.addEventListener('hashchange', settleHash);
   bindImageReanchor();
 
