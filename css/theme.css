@@ -314,9 +314,10 @@ html, body { overflow-x: clip; }
       letter-spacing: 0.09em;
       text-align: center;
       box-shadow: none;
-      color: #3e5c4b;
-      background: #f2f7f3;
     }
+    .traits-grid .trait-box:nth-child(3n + 1) { background: #fbe7ee; color: #a83e63; }
+    .traits-grid .trait-box:nth-child(3n + 2) { background: #eee8fb; color: #6b4fb3; }
+    .traits-grid .trait-box:nth-child(3n)     { background: #e3f2e8; color: #3e6b50; }
   }
 
 

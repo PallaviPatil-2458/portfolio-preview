@@ -3,6 +3,7 @@
 // approaches the viewport, so nothing can ever sit blank.
 (function () {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!location.hash) { try { window.scrollTo(0, 0); } catch (e) {} }
   // preview hook: index.html?menu=1 opens the floating menu (for testing)
   if (document.querySelector('.nav') && /\bmenu=1\b/.test(location.search)) {
     document.querySelector('.nav').classList.add('open');
