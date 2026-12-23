@@ -62,3 +62,23 @@
   window.addEventListener('load', function () { bindImageReanchor(); settleHash(); });
   window.addEventListener('hashchange', settleHash);
   bindImageReanchor();
+
+  // debug hook: index.html?debug=1 shows overflowing elements (for testing)
+  if (/\bdebug=1\b/.test(location.search)) {
+    var badge = document.createElement('div');
+    badge.style.cssText = 'position:fixed;left:6px;bottom:6px;z-index:99999;background:#111;color:#fff;font:11px monospace;padding:6px 8px;border-radius:8px;max-width:94vw;max-height:55vh;overflow:auto;white-space:pre-wrap;';
+    document.body.appendChild(badge);
+    function dbg() {
+      var de = document.documentElement, out = ['scrollW ' + de.scrollWidth + '  innerW ' + window.innerWidth];
+      document.querySelectorAll('body *').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.width > window.innerWidth + 2 || r.right > window.innerWidth + 2 || r.left < -2) {
+          var c = (typeof el.className === 'string' ? el.className : '').split(' ').slice(0, 2).join('.');
+          out.push(el.tagName.toLowerCase() + (c ? '.' + c : '') + ' L' + Math.round(r.left) + ' R' + Math.round(r.right));
+        }
+      });
+      badge.textContent = out.join('\n');
+    }
+    window.addEventListener('load', function () { dbg(); setTimeout(dbg, 1500); });
+    setTimeout(dbg, 400);
+  }
