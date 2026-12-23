@@ -345,3 +345,12 @@ html, body { overflow-x: clip; }
     .certs-grid { gap: 0.7rem; }
     .experience-grid { gap: 0.7rem; }
   }
+
+/* ---- certificates page ---- */
+.certs-hero { padding-top: 7.5rem; text-align: left; }
+.certs-grid--page { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.cert-card--tall { align-items: flex-start; text-align: left; }
+.cert-card__desc { font-size: .85rem; line-height: 1.55; color: var(--text-muted); margin-top: .55rem; font-family: var(--font-sans); font-weight: 400; }
+.certs-more-row { margin-top: 1.1rem; }
+.certs-more { display: inline-block; font-family: var(--font-sans); font-weight: 600; font-size: .85rem; color: #6b4fb3; background: #eee8fb; border: 1px solid rgba(107,79,179,.25); padding: .55rem 1.15rem; border-radius: 999px; }
+.certs-more:hover { background: #e2d8f7; }
