@@ -212,3 +212,16 @@ h1, h2, h3 { letter-spacing: -.025em; }
   border: 1px solid rgba(23,23,31,.22); border-radius: 999px;
   padding: 4px 11px; background: #fff; color: #3d3d49;
 }
+
+/* bare-minimum breathing room between sections */
+.philosophy-section, .work-section, .experience-section, .skills-section,
+.certs-section, .impact-section { padding: 2.5rem 0 !important; }
+.footer-section { padding: 3rem 0 2rem !important; }
+.section-title { margin-bottom: 1.5rem !important; }
+.section-label { margin-bottom: 0.6rem !important; }
+@media (max-width: 860px) {
+  .philosophy-section, .work-section, .experience-section, .skills-section,
+  .certs-section, .impact-section { padding: 1.75rem 0 !important; }
+  .footer-section { padding: 2rem 0 1.25rem !important; }
+  .section-title { margin-bottom: 1rem !important; }
+}

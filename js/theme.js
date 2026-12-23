@@ -37,3 +37,13 @@
   }, { threshold: 0.01, rootMargin: '0px 0px 18% 0px' });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+  // hash links: re-anchor once images finish loading, because late-loading
+  // project images shift the layout after the browser's first jump
+  function settleHash() {
+    if (!location.hash) return;
+    var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (t) t.scrollIntoView({ block: 'start' });
+  }
+  window.addEventListener('load', settleHash);
+  window.addEventListener('hashchange', settleHash);
