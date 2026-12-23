@@ -36,7 +36,7 @@ h1, h2, h3 { letter-spacing: -.025em; }
 
 /* scroll reveal (classes added by js/theme.js) */
 .reveal { opacity: 0; will-change: opacity, transform; }
-.reveal.in { animation: popin .9s cubic-bezier(.34,1.56,.64,1) both; animation-delay: var(--d, 0s); }
+.reveal.in { opacity: 1; transform: none; animation: popin .9s cubic-bezier(.34,1.56,.64,1) both; animation-delay: var(--d, 0s); }
 
 /* buttons */
 .btn { border-radius: 999px; font-weight: 800; transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s cubic-bezier(.22,1,.36,1); }
