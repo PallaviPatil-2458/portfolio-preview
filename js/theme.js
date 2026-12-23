@@ -40,12 +40,25 @@
 
   // hash links: re-anchor once images finish loading, because late-loading
   // project images shift the layout after the browser's first jump
+  var anchorActive = false;
   function settleHash() {
     if (!location.hash) return;
     var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    anchorActive = !!t;
     if (t) t.scrollIntoView({ block: 'start' });
     // drop the hash afterwards so a refresh always starts at the top
     if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   }
-  window.addEventListener('load', settleHash);
+  // lazy images loading during the jump shift the layout; re-anchor on each
+  function bindImageReanchor() {
+    document.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+      img.addEventListener('load', function () { if (anchorActive) settleHash(); });
+      img.addEventListener('error', function () { if (anchorActive) settleHash(); });
+    });
+  }
+  ['wheel', 'touchstart', 'keydown'].forEach(function (ev) {
+    window.addEventListener(ev, function () { anchorActive = false; }, { passive: true });
+  });
+  window.addEventListener('load', function () { bindImageReanchor(); settleHash(); });
   window.addEventListener('hashchange', settleHash);
+  bindImageReanchor();
