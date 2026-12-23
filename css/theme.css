@@ -146,3 +146,13 @@ h1, h2, h3 { letter-spacing: -.025em; }
 .burst.b1 { animation: spin 12s linear infinite; }
 .burst.b2 { animation: floaty 6s ease-in-out .8s infinite; }
 .burst.b3 { animation: floaty 7s ease-in-out 1.6s infinite; }
+
+/* anchor nav: sections land below the fixed pill, never under it */
+#about, #work, #experience, #skills, #certifications, #impact, #contact {
+  scroll-margin-top: 110px;
+}
+@media (max-width: 860px) {
+  #about, #work, #experience, #skills, #certifications, #impact, #contact {
+    scroll-margin-top: 84px;
+  }
+}
