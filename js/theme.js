@@ -2,6 +2,10 @@
 // Content is visible by default; each block animates in the moment it
 // approaches the viewport, so nothing can ever sit blank.
 (function () {
+  // preview hook: index.html?menu=1 opens the floating menu (for testing)
+  if (document.querySelector('.nav') && /\bmenu=1\b/.test(location.search)) {
+    document.querySelector('.nav').classList.add('open');
+  }
   var selectors = [
     '.hero__photo', '.hero__title', '.hero__subtitle', '.hero__actions',
     '.stat-card', '.section-label', '.section-title', '.philosophy-quote',
